@@ -28,7 +28,7 @@ You can try out the app by visiting the live demo here:
 
 2. **Click "Check":** Hit the "Check" button to see if the entered text is a palindrome.
 
-3. ** Result:** The app will display whether the input is a palindrome or not.
+3. **Result:** The app will display whether the input is a palindrome or not.
 
 ## License
 This project is licensed under the Apache License 2.0. See the LICENSE file for more details.
