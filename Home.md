@@ -14,7 +14,7 @@ The Palindrome Checker Web App is a simple and intuitive tool that allows users 
 
 ## Demo
 You can try out the app by visiting the live demo here:
- [Demo Link](https://root-tester.github.io/Palindrome-Checker/palindrome.html)
+ [Demo Link](https://root-tester.github.io/Palindrome-Checker/)
 
 ## Technologies Used
 * **HTML**: For creating the basic structure of the app.
